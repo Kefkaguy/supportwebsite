@@ -1,78 +1,83 @@
-import Image from "next/image";
-import { Geist, Geist_Mono } from "next/font/google";
-
-const geistSans = Geist({
-  variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
-  subsets: ["latin"],
-});
-
 export default function Home() {
   return (
-    <div
-      className={`${geistSans.className} ${geistMono.className} flex min-h-screen items-center justify-center bg-zinc-50 font-sans dark:bg-black`}
-    >
-      <main className="flex min-h-screen w-full max-w-3xl flex-col items-center justify-between py-32 px-16 bg-white dark:bg-black sm:items-start">
-        <Image
-          className="dark:invert"
-          src="/next.svg"
-          alt="Next.js logo"
-          width={100}
-          height={20}
-          priority
-        />
-        <div className="flex flex-col items-center gap-6 text-center sm:items-start sm:text-left">
-          <h1 className="max-w-xs text-3xl font-semibold leading-10 tracking-tight text-black dark:text-zinc-50">
-            To get started, edit the index.js file.
+    <main className="min-h-screen bg-[#0a0a0f] text-white px-5 py-10">
+      <div className="max-w-2xl mx-auto space-y-8">
+        {/* Title */}
+        <div>
+          <h1 className="text-3xl font-bold text-cyan-400">
+            Ghost Rush — Neon Escape
           </h1>
-          <p className="max-w-md text-lg leading-8 text-zinc-600 dark:text-zinc-400">
-            Looking for a starting point or more instructions? Head over to{" "}
-            <a
-              href="https://vercel.com/templates?framework=next.js&utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Templates
-            </a>{" "}
-            or the{" "}
-            <a
-              href="https://nextjs.org/learn?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-              className="font-medium text-zinc-950 dark:text-zinc-50"
-            >
-              Learning
-            </a>{" "}
-            center.
+          <p className="mt-3 text-gray-300">
+            Ghost Rush is a fast-paced endless arcade game where your reflexes
+            decide how long you survive. Control a glowing ghost through a neon
+            corridor filled with obstacles that get faster over time.
           </p>
         </div>
-        <div className="flex flex-col gap-4 text-base font-medium sm:flex-row">
-          <a
-            className="flex h-12 w-full items-center justify-center gap-2 rounded-full bg-foreground px-5 text-background transition-colors hover:bg-[#383838] dark:hover:bg-[#ccc] md:w-[158px]"
-            href="https://vercel.com/new?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            <Image
-              className="dark:invert"
-              src="/vercel.svg"
-              alt="Vercel logomark"
-              width={16}
-              height={16}
-            />
-            Deploy Now
-          </a>
-          <a
-            className="flex h-12 w-full items-center justify-center rounded-full border border-solid border-black/[.08] px-5 transition-colors hover:border-transparent hover:bg-black/[.04] dark:border-white/[.145] dark:hover:bg-[#1a1a1a] md:w-[158px]"
-            href="https://nextjs.org/docs/pages/getting-started?utm_source=create-next-app&utm_medium=default-template-tw&utm_campaign=create-next-app"
-            target="_blank"
-            rel="noopener noreferrer"
-          >
-            Documentation
-          </a>
-        </div>
-      </main>
-    </div>
-  );
+
+        {/* Support */}
+        <section className="bg-[#14141c] p-5 rounded-xl">
+          <h2 className="text-xl font-semibold text-pink-400">Support</h2>
+          <p className="mt-2 text-gray-300">If you need help, contact us:</p>
+          <p className="mt-2">
+            📧{" "}
+            <a
+              href="mailto:erosimcity@gmail.com"
+              className="text-cyan-400 hover:underline"
+            >
+              erosimcity@gmail.com
+            </a>
+          </p>
+        </section>
+
+        {/* How to Play */}
+        <section className="bg-[#14141c] p-5 rounded-xl">
+          <h2 className="text-xl font-semibold text-pink-400">How to Play</h2>
+          <ul className="mt-3 list-disc list-inside text-gray-300 space-y-1">
+            <li>Hold to rise, release to fall</li>
+            <li>Double-tap to teleport</li>
+            <li>Avoid obstacles and survive as long as possible</li>
+          </ul>
+        </section>
+
+        {/* FAQ */}
+        <section className="bg-[#14141c] p-5 rounded-xl">
+          <h2 className="text-xl font-semibold text-pink-400">FAQ</h2>
+
+          <div className="mt-3 space-y-4 text-gray-300">
+            <div>
+              <p className="font-semibold">Game not working?</p>
+              <p>Try restarting the app or reinstalling it.</p>
+            </div>
+
+            <div>
+              <p className="font-semibold">How do I remove ads?</p>
+              <p>You can remove ads through in-app purchase.</p>
+            </div>
+
+            <div>
+              <p className="font-semibold">I didn’t receive my purchase</p>
+              <p>Restart the app or use the restore purchases option.</p>
+            </div>
+          </div>
+        </section>
+
+        {/* Privacy Policy */}
+        <section className="bg-[#14141c] p-5 rounded-xl">
+          <h2 className="text-xl font-semibold text-pink-400">
+            Privacy Policy
+          </h2>
+          <p className="mt-2 text-gray-300">
+            Ghost Rush may collect limited data to improve user experience,
+            support gameplay features, and serve ads. We do not sell personal
+            information.
+          </p>
+
+          <p className="mt-2 text-gray-300">
+            Third-party services such as advertising providers may collect
+            anonymous usage data in accordance with their own privacy policies.
+          </p>
+        </section>
+      </div>
+    </main>
+  )
 }
